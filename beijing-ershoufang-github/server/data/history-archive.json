@@ -3050,7 +3050,7 @@
         "official-table"
       ],
       "officialTable": true,
-      "total": 621,
+      "total": 622,
       "totalQuality": "derived"
     },
     "2026-11-03": {
@@ -3063,7 +3063,7 @@
         "official-table"
       ],
       "officialTable": true,
-      "total": 595,
+      "total": 597,
       "totalQuality": "derived"
     },
     "2026-11-04": {
@@ -3076,7 +3076,7 @@
         "official-table"
       ],
       "officialTable": true,
-      "total": 748,
+      "total": 749,
       "totalQuality": "derived"
     },
     "2026-11-05": {
@@ -3089,7 +3089,7 @@
         "official-table"
       ],
       "officialTable": true,
-      "total": 713,
+      "total": 715,
       "totalQuality": "derived"
     },
     "2026-11-06": {
@@ -3102,7 +3102,7 @@
         "official-table"
       ],
       "officialTable": true,
-      "total": 695,
+      "total": 697,
       "totalQuality": "derived"
     },
     "2026-11-08": {
@@ -4995,7 +4995,18 @@
       "total": 790,
       "officialCapture": true,
       "totalQuality": "official"
+    },
+    "2026-11-28": {
+      "date": "2026-11-28",
+      "residential": 227,
+      "total": 246,
+      "quality": "official",
+      "sources": [
+        "zjw-archive"
+      ],
+      "officialCapture": true,
+      "totalQuality": "official"
     }
   },
-  "updatedAt": "2026-11-28T14:51:48.485Z"
+  "updatedAt": "2026-11-29T02:15:02.099Z"
 }
