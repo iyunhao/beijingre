@@ -3,7 +3,7 @@ window.__SNAPSHOT__ = {
   "city": "北京",
   "metric": "residential",
   "metricLabel": "住宅签约套数",
-  "updatedAt": "2026-11-30T15:08:27.677Z",
+  "updatedAt": "2026-12-01T03:14:45.658Z",
   "days": [
     {
       "date": "2025-11-10",
@@ -7778,7 +7778,7 @@ window.__SNAPSHOT__ = {
       "date": "2026-11-02",
       "value": 546,
       "residential": 546,
-      "total": 624,
+      "total": 626,
       "quality": "official",
       "totalQuality": "derived",
       "estimated": false,
@@ -7799,7 +7799,7 @@ window.__SNAPSHOT__ = {
       "date": "2026-11-03",
       "value": 524,
       "residential": 524,
-      "total": 599,
+      "total": 600,
       "quality": "official",
       "totalQuality": "derived",
       "estimated": false,
@@ -7820,7 +7820,7 @@ window.__SNAPSHOT__ = {
       "date": "2026-11-04",
       "value": 658,
       "residential": 658,
-      "total": 752,
+      "total": 754,
       "quality": "official",
       "totalQuality": "derived",
       "estimated": false,
@@ -7841,7 +7841,7 @@ window.__SNAPSHOT__ = {
       "date": "2026-11-05",
       "value": 627,
       "residential": 627,
-      "total": 717,
+      "total": 719,
       "quality": "official",
       "totalQuality": "derived",
       "estimated": false,
@@ -7862,7 +7862,7 @@ window.__SNAPSHOT__ = {
       "date": "2026-11-06",
       "value": 612,
       "residential": 612,
-      "total": 699,
+      "total": 703,
       "quality": "official",
       "totalQuality": "derived",
       "estimated": false,
@@ -8389,6 +8389,25 @@ window.__SNAPSHOT__ = {
       "weekendSum": null,
       "holiday": null,
       "makeupWorkday": false
+    },
+    {
+      "date": "2026-11-30",
+      "value": 817,
+      "residential": 817,
+      "total": 903,
+      "quality": "official",
+      "totalQuality": "official",
+      "estimated": false,
+      "sources": [
+        "zjw-archive"
+      ],
+      "weekend": false,
+      "singleDayKnown": false,
+      "unknownSplit": false,
+      "exactResidual": false,
+      "weekendSum": null,
+      "holiday": null,
+      "makeupWorkday": false
     }
   ],
   "months": {
@@ -8530,7 +8549,7 @@ window.__SNAPSHOT__ = {
       "month": "2026-11",
       "year": 2026,
       "monthNum": 11,
-      "total": 15811,
+      "total": 16725,
       "totalExact": false,
       "totalRatio": 0.8936
     }
@@ -8925,6 +8944,19 @@ window.__SNAPSHOT__ = {
       "xfResidentialArea": 5628.67,
       "source": "住建委（实时抓取）",
       "capturedAt": "2026-11-30T02:25:15.496Z"
+    },
+    {
+      "date": "2026-11-30",
+      "qfTotal": 184,
+      "qfResidential": 78,
+      "qfTotalArea": 12767.77,
+      "qfResidentialArea": 10398.75,
+      "xfTotal": 160,
+      "xfResidential": 57,
+      "xfTotalArea": 9962.33,
+      "xfResidentialArea": 6520.03,
+      "source": "住建委（实时抓取）",
+      "capturedAt": "2026-12-01T03:14:42.422Z"
     }
   ],
   "stocks": [
@@ -9376,6 +9408,21 @@ window.__SNAPSHOT__ = {
       "source": "住建委（实时抓取）",
       "note": null,
       "capturedAt": "2026-11-30T02:25:15.504Z",
+      "live": true
+    },
+    {
+      "date": "2026-11-30",
+      "qfStockTotal": 58151,
+      "qfStockResidential": 25822,
+      "qfStockTotalArea": 5282230.76,
+      "qfStockResidentialArea": 3743622.68,
+      "xfStockTotal": 207990,
+      "xfStockResidential": 25745,
+      "xfStockTotalArea": 10880929.19,
+      "xfStockResidentialArea": 3178536.17,
+      "source": "住建委（实时抓取）",
+      "note": null,
+      "capturedAt": "2026-12-01T03:14:42.428Z",
       "live": true
     }
   ],
@@ -10266,12 +10313,12 @@ window.__SNAPSHOT__ = {
   "quality": {
     "range": {
       "from": "2025-11-10",
-      "to": "2026-11-29"
+      "to": "2026-11-30"
     },
-    "rebuiltAt": "2026-11-30T15:08:27.677Z",
+    "rebuiltAt": "2026-12-01T03:14:45.658Z",
     "counts": {
-      "total": 385,
-      "official": 333,
+      "total": 386,
+      "official": 334,
       "exact": 38,
       "derived": 14,
       "estimated": 0
@@ -10432,11 +10479,11 @@ window.__SNAPSHOT__ = {
       },
       {
         "month": "2026-11",
-        "days": 29,
-        "weekdays": 20,
+        "days": 30,
+        "weekdays": 21,
         "estimated": 0,
         "derived": 0,
-        "sum": 14128,
+        "sum": 14945,
         "official": null,
         "deviation": null,
         "missingWeekdays": 0,
@@ -10537,8 +10584,8 @@ window.__SNAPSHOT__ = {
         "source": "住建委月统计（实时抓取）"
       },
       "2026-11": {
-        "total": 15811,
-        "residential": 14128,
+        "total": 16725,
+        "residential": 14945,
         "ratio": 0.8936,
         "exact": false,
         "source": "按当月住宅占网签总量比例推算"
