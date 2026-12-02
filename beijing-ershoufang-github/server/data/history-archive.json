@@ -5044,11 +5044,14 @@
       "total": 529,
       "quality": "official",
       "sources": [
-        "zjw-archive"
+        "zjw-archive",
+        "history-archive",
+        "zjw"
       ],
       "officialCapture": true,
-      "totalQuality": "official"
+      "totalQuality": "official",
+      "archived": true
     }
   },
-  "updatedAt": "2026-12-02T03:23:44.346Z"
+  "updatedAt": "2026-12-02T16:22:04.847Z"
 }
