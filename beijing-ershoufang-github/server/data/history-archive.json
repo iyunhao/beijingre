@@ -5058,11 +5058,14 @@
       "total": 598,
       "quality": "official",
       "sources": [
-        "zjw-archive"
+        "zjw-archive",
+        "history-archive",
+        "zjw"
       ],
       "officialCapture": true,
-      "totalQuality": "official"
+      "totalQuality": "official",
+      "archived": true
     }
   },
-  "updatedAt": "2026-12-03T03:39:46.646Z"
+  "updatedAt": "2026-12-03T16:31:03.669Z"
 }
