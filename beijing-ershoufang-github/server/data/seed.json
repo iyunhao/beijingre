@@ -2,16 +2,16 @@
   "meta": {
     "city": "北京",
     "metric": "residential",
-    "updatedAt": "2026-12-02T16:22:05.799Z",
+    "updatedAt": "2026-12-03T03:39:46.666Z",
     "lastError": null,
-    "rebuiltAt": "2026-12-02T16:22:05.799Z",
+    "rebuiltAt": "2026-12-03T03:39:46.666Z",
     "range": {
       "from": "2025-11-10",
-      "to": "2026-12-01"
+      "to": "2026-12-02"
     },
     "counts": {
-      "total": 387,
-      "official": 335,
+      "total": 388,
+      "official": 336,
       "exact": 38,
       "derived": 14,
       "estimated": 0
@@ -182,11 +182,11 @@
       },
       {
         "month": "2026-12",
-        "days": 1,
-        "weekdays": 1,
+        "days": 2,
+        "weekdays": 2,
         "estimated": 0,
         "derived": 0,
-        "sum": 476,
+        "sum": 1020,
         "official": null,
         "deviation": null,
         "missingWeekdays": 0,
@@ -320,25 +320,25 @@
         "source": "按当月住宅占网签总量比例推算"
       },
       "2026-12": {
-        "total": 533,
-        "residential": 476,
+        "total": 1142,
+        "residential": 1020,
         "ratio": 0.8936,
         "exact": false,
         "source": "按当月住宅占网签总量比例推算"
       }
     },
     "estimatedDays": [],
-    "lastNewHomeDate": "2026-12-01",
+    "lastNewHomeDate": "2026-12-02",
     "newHomeCount": 10,
     "history": {
-      "archivedDays": 387,
+      "archivedDays": 388,
       "first": "2025-11-10",
-      "last": "2026-12-01",
-      "updatedAt": "2026-12-02T16:22:04.847Z",
-      "carriedThisRun": 142
+      "last": "2026-12-02",
+      "updatedAt": "2026-12-03T03:39:46.646Z",
+      "carriedThisRun": 143
     },
-    "lastStockDate": "2026-12-01",
-    "stockCount": 32
+    "lastStockDate": "2026-12-02",
+    "stockCount": 33
   },
   "days": {
     "2025-12-01": {
@@ -5392,6 +5392,20 @@
       "officialCapture": true,
       "totalQuality": "official",
       "archived": true
+    },
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "residential": 544,
+      "total": 598,
+      "quality": "official",
+      "sources": [
+        "zjw-archive",
+        "history-archive",
+        "zjw"
+      ],
+      "officialCapture": true,
+      "totalQuality": "official",
+      "archived": true
     }
   },
   "months": {
@@ -5541,7 +5555,7 @@
       "month": "2026-12",
       "year": 2026,
       "monthNum": 12,
-      "total": 533,
+      "total": 1142,
       "totalExact": false,
       "totalRatio": 0.8936
     }
@@ -5962,6 +5976,19 @@
       "xfResidentialArea": 4803.29,
       "source": "住建委（实时抓取）",
       "capturedAt": "2026-12-02T03:23:41.010Z"
+    },
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "qfTotal": 37,
+      "qfResidential": 14,
+      "qfTotalArea": 2132.13,
+      "qfResidentialArea": 1752.55,
+      "xfTotal": 133,
+      "xfResidential": 43,
+      "xfTotalArea": 9438.27,
+      "xfResidentialArea": 5113.16,
+      "source": "住建委（实时抓取）",
+      "capturedAt": "2026-12-03T03:39:41.555Z"
     }
   },
   "stocks": {
@@ -6417,6 +6444,20 @@
       "source": "住建委（实时抓取）",
       "note": null,
       "capturedAt": "2026-12-02T03:23:41.016Z"
+    },
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "qfStockTotal": 58064,
+      "qfStockResidential": 25787,
+      "qfStockTotalArea": 5281180.16,
+      "qfStockResidentialArea": 3739528.24,
+      "xfStockTotal": 208705,
+      "xfStockResidential": 25744,
+      "xfStockTotalArea": 10929082.8,
+      "xfStockResidentialArea": 3186174.09,
+      "source": "住建委（实时抓取）",
+      "note": null,
+      "capturedAt": "2026-12-03T03:39:41.568Z"
     }
   }
 }
