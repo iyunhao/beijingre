@@ -185,40 +185,48 @@
       "residential": 452,
       "quality": "exact",
       "sources": [
-        "fangshi-daily"
+        "fangshi-daily",
+        "history-archive"
       ],
       "total": 506,
-      "totalQuality": "derived"
+      "totalQuality": "derived",
+      "archived": true
     },
     "2025-12-02": {
       "date": "2025-12-02",
       "residential": 452,
       "quality": "exact",
       "sources": [
-        "fangshi-daily"
+        "fangshi-daily",
+        "history-archive"
       ],
       "total": 506,
-      "totalQuality": "derived"
+      "totalQuality": "derived",
+      "archived": true
     },
     "2025-12-03": {
       "date": "2025-12-03",
       "residential": 569,
       "quality": "exact",
       "sources": [
-        "fangshi-daily"
+        "fangshi-daily",
+        "history-archive"
       ],
       "total": 637,
-      "totalQuality": "derived"
+      "totalQuality": "derived",
+      "archived": true
     },
     "2025-12-04": {
       "date": "2025-12-04",
       "residential": 571,
       "quality": "exact",
       "sources": [
-        "fangshi-daily"
+        "fangshi-daily",
+        "history-archive"
       ],
       "total": 639,
-      "totalQuality": "derived"
+      "totalQuality": "derived",
+      "archived": true
     },
     "2025-12-05": {
       "date": "2025-12-05",
@@ -407,7 +415,7 @@
       "sources": [
         "fangshi-daily"
       ],
-      "total": 1159,
+      "total": 1158,
       "totalQuality": "derived"
     },
     "2026-01-01": {
@@ -4664,41 +4672,47 @@
       "residential": 229,
       "quality": "derived",
       "sources": [
-        "median-weekend"
+        "median-weekend",
+        "history-archive"
       ],
       "calibrated": true,
       "total": 256,
-      "totalQuality": "derived"
+      "totalQuality": "derived",
+      "archived": true
     },
     "2025-11-30": {
       "date": "2025-11-30",
       "residential": 98,
       "quality": "derived",
       "sources": [
-        "median-weekend"
+        "median-weekend",
+        "history-archive"
       ],
       "calibrated": true,
       "total": 110,
-      "totalQuality": "derived"
+      "totalQuality": "derived",
+      "archived": true
     },
     "2025-12-06": {
       "date": "2025-12-06",
-      "residential": 203,
+      "residential": 231,
       "quality": "derived",
       "sources": [
-        "weekly-residual"
+        "median-weekend"
       ],
-      "total": 227,
+      "calibrated": true,
+      "total": 259,
       "totalQuality": "derived"
     },
     "2025-12-07": {
       "date": "2025-12-07",
-      "residential": 87,
+      "residential": 99,
       "quality": "derived",
       "sources": [
-        "weekly-residual"
+        "median-weekend"
       ],
-      "total": 97,
+      "calibrated": true,
+      "total": 111,
       "totalQuality": "derived"
     },
     "2025-12-13": {
@@ -5027,13 +5041,13 @@
     "2026-11-30": {
       "date": "2026-11-30",
       "residential": 817,
-      "total": 903,
       "quality": "official",
       "sources": [
-        "zjw-archive",
-        "history-archive",
-        "zjw"
+        "fangshi-daily",
+        "zjw",
+        "zjw-archive"
       ],
+      "total": 903,
       "officialCapture": true,
       "totalQuality": "official",
       "archived": true
@@ -5041,13 +5055,13 @@
     "2026-12-01": {
       "date": "2026-12-01",
       "residential": 476,
-      "total": 529,
       "quality": "official",
       "sources": [
-        "zjw-archive",
-        "history-archive",
-        "zjw"
+        "fangshi-daily",
+        "zjw",
+        "zjw-archive"
       ],
+      "total": 529,
       "officialCapture": true,
       "totalQuality": "official",
       "archived": true
@@ -5055,17 +5069,29 @@
     "2026-12-02": {
       "date": "2026-12-02",
       "residential": 544,
-      "total": 598,
       "quality": "official",
       "sources": [
-        "zjw-archive",
-        "history-archive",
-        "zjw"
+        "fangshi-daily",
+        "zjw",
+        "zjw-archive"
       ],
+      "total": 598,
       "officialCapture": true,
       "totalQuality": "official",
       "archived": true
+    },
+    "2026-12-03": {
+      "date": "2026-12-03",
+      "residential": 584,
+      "quality": "official",
+      "sources": [
+        "fangshi-daily",
+        "zjw-archive"
+      ],
+      "total": 651,
+      "officialCapture": true,
+      "totalQuality": "official"
     }
   },
-  "updatedAt": "2026-12-03T16:31:03.669Z"
+  "updatedAt": "2026-12-04T03:02:43.493Z"
 }
