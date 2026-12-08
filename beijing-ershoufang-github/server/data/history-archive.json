@@ -5141,11 +5141,14 @@
       "total": 665,
       "quality": "official",
       "sources": [
-        "zjw-archive"
+        "zjw-archive",
+        "history-archive",
+        "zjw"
       ],
       "officialCapture": true,
-      "totalQuality": "official"
+      "totalQuality": "official",
+      "archived": true
     }
   },
-  "updatedAt": "2026-12-08T02:25:53.040Z"
+  "updatedAt": "2026-12-08T15:07:15.161Z"
 }
