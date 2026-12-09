@@ -233,30 +233,36 @@
       "residential": 614,
       "quality": "exact",
       "sources": [
-        "fangshi-daily"
+        "fangshi-daily",
+        "history-archive"
       ],
       "total": 687,
-      "totalQuality": "derived"
+      "totalQuality": "derived",
+      "archived": true
     },
     "2025-12-08": {
       "date": "2025-12-08",
       "residential": 679,
       "quality": "exact",
       "sources": [
-        "fangshi-daily"
+        "fangshi-daily",
+        "history-archive"
       ],
       "total": 760,
-      "totalQuality": "derived"
+      "totalQuality": "derived",
+      "archived": true
     },
     "2025-12-09": {
       "date": "2025-12-09",
       "residential": 549,
       "quality": "exact",
       "sources": [
-        "fangshi-daily"
+        "fangshi-daily",
+        "history-archive"
       ],
       "total": 614,
-      "totalQuality": "derived"
+      "totalQuality": "derived",
+      "archived": true
     },
     "2025-12-10": {
       "date": "2025-12-10",
@@ -415,7 +421,7 @@
       "sources": [
         "fangshi-daily"
       ],
-      "total": 1158,
+      "total": 1156,
       "totalQuality": "derived"
     },
     "2026-01-01": {
@@ -4698,14 +4704,40 @@
       "residential": 231,
       "quality": "derived",
       "sources": [
+        "median-weekend",
+        "history-archive"
+      ],
+      "calibrated": true,
+      "total": 259,
+      "totalQuality": "derived",
+      "archived": true
+    },
+    "2025-12-07": {
+      "date": "2025-12-07",
+      "residential": 99,
+      "quality": "derived",
+      "sources": [
+        "median-weekend",
+        "history-archive"
+      ],
+      "calibrated": true,
+      "total": 111,
+      "totalQuality": "derived",
+      "archived": true
+    },
+    "2025-12-13": {
+      "date": "2025-12-13",
+      "residential": 231,
+      "quality": "derived",
+      "sources": [
         "median-weekend"
       ],
       "calibrated": true,
       "total": 259,
       "totalQuality": "derived"
     },
-    "2025-12-07": {
-      "date": "2025-12-07",
+    "2025-12-14": {
+      "date": "2025-12-14",
       "residential": 99,
       "quality": "derived",
       "sources": [
@@ -4713,26 +4745,6 @@
       ],
       "calibrated": true,
       "total": 111,
-      "totalQuality": "derived"
-    },
-    "2025-12-13": {
-      "date": "2025-12-13",
-      "residential": 221,
-      "quality": "derived",
-      "sources": [
-        "weekly-residual"
-      ],
-      "total": 247,
-      "totalQuality": "derived"
-    },
-    "2025-12-14": {
-      "date": "2025-12-14",
-      "residential": 95,
-      "quality": "derived",
-      "sources": [
-        "weekly-residual"
-      ],
-      "total": 106,
       "totalQuality": "derived"
     },
     "2025-12-20": {
@@ -5096,13 +5108,13 @@
     "2026-12-04": {
       "date": "2026-12-04",
       "residential": 616,
-      "total": 696,
       "quality": "official",
       "sources": [
-        "zjw-archive",
-        "history-archive",
-        "zjw"
+        "fangshi-daily",
+        "zjw",
+        "zjw-archive"
       ],
+      "total": 696,
       "officialCapture": true,
       "totalQuality": "official",
       "archived": true
@@ -5138,17 +5150,29 @@
     "2026-12-07": {
       "date": "2026-12-07",
       "residential": 585,
-      "total": 665,
       "quality": "official",
       "sources": [
-        "zjw-archive",
-        "history-archive",
-        "zjw"
+        "fangshi-daily",
+        "zjw",
+        "zjw-archive"
       ],
+      "total": 665,
       "officialCapture": true,
       "totalQuality": "official",
       "archived": true
+    },
+    "2026-12-08": {
+      "date": "2026-12-08",
+      "residential": 504,
+      "quality": "official",
+      "sources": [
+        "fangshi-daily",
+        "zjw-archive"
+      ],
+      "total": 586,
+      "officialCapture": true,
+      "totalQuality": "official"
     }
   },
-  "updatedAt": "2026-12-08T15:07:15.161Z"
+  "updatedAt": "2026-12-09T02:22:54.438Z"
 }
