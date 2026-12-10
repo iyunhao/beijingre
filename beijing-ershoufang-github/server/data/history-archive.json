@@ -5180,11 +5180,14 @@
       "total": 709,
       "quality": "official",
       "sources": [
-        "zjw-archive"
+        "zjw-archive",
+        "history-archive",
+        "zjw"
       ],
       "officialCapture": true,
-      "totalQuality": "official"
+      "totalQuality": "official",
+      "archived": true
     }
   },
-  "updatedAt": "2026-12-10T02:57:01.017Z"
+  "updatedAt": "2026-12-10T15:46:16.981Z"
 }
