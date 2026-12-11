@@ -5194,11 +5194,14 @@
       "total": 597,
       "quality": "official",
       "sources": [
-        "zjw-archive"
+        "zjw-archive",
+        "history-archive",
+        "zjw"
       ],
       "officialCapture": true,
-      "totalQuality": "official"
+      "totalQuality": "official",
+      "archived": true
     }
   },
-  "updatedAt": "2026-12-11T02:53:08.726Z"
+  "updatedAt": "2026-12-11T15:38:26.541Z"
 }
