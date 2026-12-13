@@ -5228,11 +5228,14 @@
       "total": 227,
       "quality": "official",
       "sources": [
-        "zjw-archive"
+        "zjw-archive",
+        "history-archive",
+        "zjw"
       ],
       "officialCapture": true,
-      "totalQuality": "official"
+      "totalQuality": "official",
+      "archived": true
     }
   },
-  "updatedAt": "2026-12-13T02:49:09.372Z"
+  "updatedAt": "2026-12-13T15:09:11.740Z"
 }
