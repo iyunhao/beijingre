@@ -2,16 +2,16 @@
   "meta": {
     "city": "北京",
     "metric": "residential",
-    "updatedAt": "2026-12-12T15:06:06.914Z",
+    "updatedAt": "2026-12-13T02:49:09.385Z",
     "lastError": null,
-    "rebuiltAt": "2026-12-12T15:06:06.914Z",
+    "rebuiltAt": "2026-12-13T02:49:09.385Z",
     "range": {
       "from": "2025-11-10",
-      "to": "2026-12-11"
+      "to": "2026-12-12"
     },
     "counts": {
-      "total": 397,
-      "official": 345,
+      "total": 398,
+      "official": 346,
       "exact": 38,
       "derived": 14,
       "estimated": 0
@@ -21,7 +21,7 @@
     "warnings": [
       "周总量冲突 2026-05-18：房市儿 8570 vs 凰家周刊 4126，采用凰家周刊",
       "周总量冲突 2026-05-25：房市儿 3739 vs 凰家周刊 4385，采用凰家周刊",
-      "周总量异常 2025-12-08：2327（fangshi-weekly），残差 -912 远超正常范围，已忽略"
+      "周总量异常 2025-12-08：133（fangshi-weekly），残差 -3106 远超正常范围，已忽略"
     ],
     "reconciliation": [
       {
@@ -182,11 +182,11 @@
       },
       {
         "month": "2026-12",
-        "days": 11,
+        "days": 12,
         "weekdays": 9,
         "estimated": 0,
         "derived": 0,
-        "sum": 5384,
+        "sum": 5596,
         "official": null,
         "deviation": null,
         "missingWeekdays": 0,
@@ -222,8 +222,8 @@
     "suspiciousWeeks": [
       {
         "week": "2025-12-08",
-        "residual": -912,
-        "anchor": 2327,
+        "residual": -3106,
+        "anchor": 133,
         "source": "fangshi-weekly"
       }
     ],
@@ -320,57 +320,27 @@
         "source": "按当月住宅占网签总量比例推算"
       },
       "2026-12": {
-        "total": 6025,
-        "residential": 5384,
+        "total": 6263,
+        "residential": 5596,
         "ratio": 0.8936,
         "exact": false,
         "source": "按当月住宅占网签总量比例推算"
       }
     },
     "estimatedDays": [],
-    "lastNewHomeDate": "2026-12-11",
+    "lastNewHomeDate": "2026-12-12",
     "newHomeCount": 10,
     "history": {
-      "archivedDays": 397,
+      "archivedDays": 398,
       "first": "2025-11-10",
-      "last": "2026-12-11",
-      "updatedAt": "2026-12-12T15:06:06.896Z",
-      "carriedThisRun": 152
+      "last": "2026-12-12",
+      "updatedAt": "2026-12-13T02:49:09.372Z",
+      "carriedThisRun": 153
     },
-    "lastStockDate": "2026-12-11",
-    "stockCount": 42
+    "lastStockDate": "2026-12-12",
+    "stockCount": 43
   },
   "days": {
-    "2025-12-10": {
-      "date": "2025-12-10",
-      "residential": 685,
-      "quality": "exact",
-      "sources": [
-        "fangshi-daily"
-      ],
-      "total": 767,
-      "totalQuality": "derived"
-    },
-    "2025-12-11": {
-      "date": "2025-12-11",
-      "residential": 682,
-      "quality": "exact",
-      "sources": [
-        "fangshi-daily"
-      ],
-      "total": 763,
-      "totalQuality": "derived"
-    },
-    "2025-12-12": {
-      "date": "2025-12-12",
-      "residential": 644,
-      "quality": "exact",
-      "sources": [
-        "fangshi-daily"
-      ],
-      "total": 721,
-      "totalQuality": "derived"
-    },
     "2025-12-15": {
       "date": "2025-12-15",
       "residential": 632,
@@ -3501,6 +3471,48 @@
       "officialCapture": true,
       "totalQuality": "official"
     },
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "residential": 627,
+      "quality": "official",
+      "sources": [
+        "fangshi-daily",
+        "zjw",
+        "zjw-archive"
+      ],
+      "total": 709,
+      "officialCapture": true,
+      "totalQuality": "official",
+      "archived": true
+    },
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "residential": 540,
+      "quality": "official",
+      "sources": [
+        "fangshi-daily",
+        "zjw",
+        "zjw-archive"
+      ],
+      "total": 597,
+      "officialCapture": true,
+      "totalQuality": "official",
+      "archived": true
+    },
+    "2026-12-11": {
+      "date": "2026-12-11",
+      "residential": 607,
+      "quality": "official",
+      "sources": [
+        "fangshi-daily",
+        "zjw",
+        "zjw-archive"
+      ],
+      "total": 664,
+      "officialCapture": true,
+      "totalQuality": "official",
+      "archived": true
+    },
     "2025-11-10": {
       "date": "2025-11-10",
       "residential": 635,
@@ -3762,6 +3774,42 @@
         "history-archive"
       ],
       "total": 614,
+      "totalQuality": "derived",
+      "archived": true
+    },
+    "2025-12-10": {
+      "date": "2025-12-10",
+      "residential": 685,
+      "quality": "exact",
+      "sources": [
+        "fangshi-daily",
+        "history-archive"
+      ],
+      "total": 767,
+      "totalQuality": "derived",
+      "archived": true
+    },
+    "2025-12-11": {
+      "date": "2025-12-11",
+      "residential": 682,
+      "quality": "exact",
+      "sources": [
+        "fangshi-daily",
+        "history-archive"
+      ],
+      "total": 763,
+      "totalQuality": "derived",
+      "archived": true
+    },
+    "2025-12-12": {
+      "date": "2025-12-12",
+      "residential": 644,
+      "quality": "exact",
+      "sources": [
+        "fangshi-daily",
+        "history-archive"
+      ],
+      "total": 721,
       "totalQuality": "derived",
       "archived": true
     },
@@ -5515,38 +5563,10 @@
       "totalQuality": "official",
       "archived": true
     },
-    "2026-12-09": {
-      "date": "2026-12-09",
-      "residential": 627,
-      "total": 709,
-      "quality": "official",
-      "sources": [
-        "zjw-archive",
-        "history-archive",
-        "zjw"
-      ],
-      "officialCapture": true,
-      "totalQuality": "official",
-      "archived": true
-    },
-    "2026-12-10": {
-      "date": "2026-12-10",
-      "residential": 540,
-      "total": 597,
-      "quality": "official",
-      "sources": [
-        "zjw-archive",
-        "history-archive",
-        "zjw"
-      ],
-      "officialCapture": true,
-      "totalQuality": "official",
-      "archived": true
-    },
-    "2026-12-11": {
-      "date": "2026-12-11",
-      "residential": 607,
-      "total": 664,
+    "2026-12-12": {
+      "date": "2026-12-12",
+      "residential": 212,
+      "total": 227,
       "quality": "official",
       "sources": [
         "zjw-archive",
@@ -5708,7 +5728,7 @@
       "month": "2026-12",
       "year": 2026,
       "monthNum": 12,
-      "total": 6025,
+      "total": 6263,
       "totalExact": false,
       "totalRatio": 0.8936
     }
@@ -6259,6 +6279,19 @@
       "xfResidentialArea": 6173.9,
       "source": "住建委（实时抓取）",
       "capturedAt": "2026-12-12T15:06:04.065Z"
+    },
+    "2026-12-12": {
+      "date": "2026-12-12",
+      "qfTotal": 89,
+      "qfResidential": 54,
+      "qfTotalArea": 7004.5,
+      "qfResidentialArea": 6335.36,
+      "xfTotal": 74,
+      "xfResidential": 14,
+      "xfTotalArea": 4015.81,
+      "xfResidentialArea": 1834.06,
+      "source": "住建委（实时抓取）",
+      "capturedAt": "2026-12-13T02:49:04.483Z"
     }
   },
   "stocks": {
@@ -6854,6 +6887,20 @@
       "source": "住建委（实时抓取）",
       "note": null,
       "capturedAt": "2026-12-12T15:06:04.072Z"
+    },
+    "2026-12-12": {
+      "date": "2026-12-12",
+      "qfStockTotal": 59294,
+      "qfStockResidential": 26119,
+      "qfStockTotalArea": 5382680.95,
+      "qfStockResidentialArea": 3821027.64,
+      "xfStockTotal": 207457,
+      "xfStockResidential": 26076,
+      "xfStockTotalArea": 10877727.15,
+      "xfStockResidentialArea": 3203590.39,
+      "source": "住建委（实时抓取）",
+      "note": null,
+      "capturedAt": "2026-12-13T02:49:04.512Z"
     }
   }
 }

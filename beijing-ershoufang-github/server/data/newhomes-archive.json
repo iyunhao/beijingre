@@ -546,7 +546,20 @@
       "xfResidentialArea": 6173.9,
       "source": "住建委（实时抓取）",
       "capturedAt": "2026-12-12T15:06:04.065Z"
+    },
+    {
+      "date": "2026-12-12",
+      "qfTotal": 89,
+      "qfResidential": 54,
+      "qfTotalArea": 7004.5,
+      "qfResidentialArea": 6335.36,
+      "xfTotal": 74,
+      "xfResidential": 14,
+      "xfTotalArea": 4015.81,
+      "xfResidentialArea": 1834.06,
+      "source": "住建委（实时抓取）",
+      "capturedAt": "2026-12-13T02:49:04.483Z"
     }
   ],
-  "updatedAt": "2026-12-12T15:06:04.071Z"
+  "updatedAt": "2026-12-13T02:49:04.488Z"
 }
