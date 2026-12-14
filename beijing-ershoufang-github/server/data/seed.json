@@ -2,9 +2,9 @@
   "meta": {
     "city": "北京",
     "metric": "residential",
-    "updatedAt": "2026-12-14T02:57:12.348Z",
+    "updatedAt": "2026-12-14T15:57:34.122Z",
     "lastError": null,
-    "rebuiltAt": "2026-12-14T02:57:12.348Z",
+    "rebuiltAt": "2026-12-14T15:57:34.122Z",
     "range": {
       "from": "2025-11-10",
       "to": "2026-12-13"
@@ -334,7 +334,7 @@
       "archivedDays": 399,
       "first": "2025-11-10",
       "last": "2026-12-13",
-      "updatedAt": "2026-12-14T02:57:12.334Z",
+      "updatedAt": "2026-12-14T15:57:33.176Z",
       "carriedThisRun": 154
     },
     "lastStockDate": "2026-12-13",

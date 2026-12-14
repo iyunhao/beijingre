@@ -5242,11 +5242,14 @@
       "total": 112,
       "quality": "official",
       "sources": [
-        "zjw-archive"
+        "zjw-archive",
+        "history-archive",
+        "zjw"
       ],
       "officialCapture": true,
-      "totalQuality": "official"
+      "totalQuality": "official",
+      "archived": true
     }
   },
-  "updatedAt": "2026-12-14T02:57:12.334Z"
+  "updatedAt": "2026-12-14T15:57:33.176Z"
 }
