@@ -305,10 +305,12 @@
       "residential": 632,
       "quality": "exact",
       "sources": [
-        "fangshi-daily"
+        "fangshi-daily",
+        "history-archive"
       ],
       "total": 707,
-      "totalQuality": "derived"
+      "totalQuality": "derived",
+      "archived": true
     },
     "2025-12-16": {
       "date": "2025-12-16",
@@ -4736,41 +4738,47 @@
       "residential": 231,
       "quality": "derived",
       "sources": [
-        "median-weekend"
+        "median-weekend",
+        "history-archive"
       ],
       "calibrated": true,
       "total": 259,
-      "totalQuality": "derived"
+      "totalQuality": "derived",
+      "archived": true
     },
     "2025-12-14": {
       "date": "2025-12-14",
       "residential": 99,
       "quality": "derived",
       "sources": [
-        "median-weekend"
+        "median-weekend",
+        "history-archive"
       ],
       "calibrated": true,
       "total": 111,
-      "totalQuality": "derived"
+      "totalQuality": "derived",
+      "archived": true
     },
     "2025-12-20": {
       "date": "2025-12-20",
-      "residential": 282,
+      "residential": 229,
       "quality": "derived",
       "sources": [
-        "weekly-residual"
+        "median-weekend"
       ],
-      "total": 316,
+      "calibrated": true,
+      "total": 256,
       "totalQuality": "derived"
     },
     "2025-12-21": {
       "date": "2025-12-21",
-      "residential": 121,
+      "residential": 98,
       "quality": "derived",
       "sources": [
-        "weekly-residual"
+        "median-weekend"
       ],
-      "total": 135,
+      "calibrated": true,
+      "total": 110,
       "totalQuality": "derived"
     },
     "2025-12-27": {
@@ -5249,7 +5257,19 @@
       "officialCapture": true,
       "totalQuality": "official",
       "archived": true
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "residential": 599,
+      "quality": "official",
+      "sources": [
+        "fangshi-daily",
+        "zjw-archive"
+      ],
+      "total": 665,
+      "officialCapture": true,
+      "totalQuality": "official"
     }
   },
-  "updatedAt": "2026-12-14T15:57:33.176Z"
+  "updatedAt": "2026-12-15T02:46:35.316Z"
 }

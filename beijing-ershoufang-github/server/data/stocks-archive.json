@@ -1,6 +1,6 @@
 {
   "readme": "可售期房统计/未签约现房统计「其中住宅套数」历史锚点。住建委只公示当前快照，历史逐日值无法回补；本文件为网页存档与页面静态快照中的稀疏真实锚点，此后由每日采集逐日累积（见 server/src/stocks.js）。空白日期代表未采集，不是 0。",
-  "updatedAt": "2026-12-14T02:57:08.748Z",
+  "updatedAt": "2026-12-15T02:46:31.467Z",
   "records": [
     {
       "date": "2020-01-14",
@@ -622,6 +622,20 @@
       "source": "住建委（实时抓取）",
       "note": null,
       "capturedAt": "2026-12-14T02:57:08.747Z"
+    },
+    {
+      "date": "2026-12-14",
+      "qfStockTotal": 59155,
+      "qfStockResidential": 26043,
+      "qfStockTotalArea": 5371998.02,
+      "qfStockResidentialArea": 3811921.53,
+      "xfStockTotal": 207291,
+      "xfStockResidential": 26054,
+      "xfStockTotalArea": 10869029.29,
+      "xfStockResidentialArea": 3198464.23,
+      "source": "住建委（实时抓取）",
+      "note": null,
+      "capturedAt": "2026-12-15T02:46:31.466Z"
     }
   ]
 }
