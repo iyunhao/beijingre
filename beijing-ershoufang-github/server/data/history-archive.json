@@ -5291,11 +5291,14 @@
       "total": 681,
       "quality": "official",
       "sources": [
-        "zjw-archive"
+        "zjw-archive",
+        "history-archive",
+        "zjw"
       ],
       "officialCapture": true,
-      "totalQuality": "official"
+      "totalQuality": "official",
+      "archived": true
     }
   },
-  "updatedAt": "2026-12-16T22:24:04.391Z"
+  "updatedAt": "2026-12-16T22:35:03.932Z"
 }

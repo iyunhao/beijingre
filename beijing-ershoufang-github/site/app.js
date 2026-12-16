@@ -199,15 +199,25 @@
     return m.residential != null ? m.residential : null;
   }
 
-  /** 去年同月（仅住宅口径有原始数据；总量口径按住宅占比换算） */
-  function prevYearValue(prevKey) {
-    const pv = state.external && state.external.prevYear && state.external.prevYear[prevKey];
+  /**
+   * external.json 里按月存档的权威值（住建委月报，逐条标注出处）。
+   * 唯一入口：去年同月的灰柱、早期月份的蓝柱都走这里，确保两种口径下
+   * 同一个月份的数值完全一致，不会一个用住宅、一个用总量。
+   * 住宅口径直接取 residential；总量口径优先用 monthlyTotal 的原始总量，
+   * 否则按全站住宅占比换算。
+   */
+  function archivedMonthValue(monthKey) {
+    const pv = state.external && state.external.prevYear && state.external.prevYear[monthKey];
     if (!pv || pv.residential == null) return null;
     if (state.metric !== 'total') return pv.residential;
-    const mt = state.external.monthlyTotal && state.external.monthlyTotal[prevKey];
+    const mt = state.external.monthlyTotal && state.external.monthlyTotal[monthKey];
     if (mt && mt.total) return mt.total;
-    const ratio = globalRatio();
-    return Math.round(pv.residential / ratio);
+    return Math.round(pv.residential / globalRatio());
+  }
+
+  /** 去年同月（住宅口径为原值；总量口径按住宅占比换算） */
+  function prevYearValue(prevKey) {
+    return archivedMonthValue(prevKey);
   }
 
   /** 全站住宅 / 网上签约总量占比（中位数），用于总量口径的换算兜底 */
@@ -285,9 +295,9 @@
     const isComplete = elapsed >= total;
     const officialMonth = officialMonthValue(monthKey);
     // 早期月份（本站日序列尚未覆盖整月）用 external.json 里逐条标注出处的住建委月报值，
-    // 避免「25/11 蓝柱只有 21 天加总 10,783，而 26/11 灰柱用整月 14,446」的口径打架。
-    const pv = state.external && state.external.prevYear && state.external.prevYear[monthKey];
-    const monthTotal = officialMonth != null ? officialMonth : pv && pv.residential != null ? pv.residential : sum;
+    // 走 archivedMonthValue 与去年同月灰柱共用一套口径换算，避免两个 tab 数字打架。
+    const archived = archivedMonthValue(monthKey);
+    const monthTotal = officialMonth != null ? officialMonth : archived != null ? archived : sum;
 
     // 「预估本月」已按用户要求下线，不再做剩余工作日外推；
     // 服务端 stats.js 的 forecast 字段仍保留（数据层，不影响页面）。
@@ -297,6 +307,8 @@
       monthTotal,
       dailySum: sum,
       officialMonth,
+      // 月合计取自 external.json 的住建委月报存档（本站逐日序列尚未覆盖整月的早期月份）
+      archivedMonth: officialMonth == null && archived != null ? archived : null,
       deviation:
         officialMonth != null && officialMonth > 0
           ? Number((((sum - officialMonth) / officialMonth) * 100).toFixed(2))
@@ -631,6 +643,8 @@
       } else {
         parts.push(`与官方月报（${fmt(month.officialMonth)} 套）一致`);
       }
+    } else if (month.archivedMonth != null) {
+      parts.push(`月合计取住建委月报存档 ${fmt(month.archivedMonth)} 套（本站逐日数据未覆盖整月）`);
     } else {
       parts.push('月合计为逐日加总');
     }
