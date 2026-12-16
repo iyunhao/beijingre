@@ -2,9 +2,9 @@
   "meta": {
     "city": "北京",
     "metric": "residential",
-    "updatedAt": "2026-12-16T14:52:10.444Z",
+    "updatedAt": "2026-12-16T22:00:05.114Z",
     "lastError": null,
-    "rebuiltAt": "2026-12-16T14:52:10.444Z",
+    "rebuiltAt": "2026-12-16T22:00:05.114Z",
     "range": {
       "from": "2025-11-10",
       "to": "2026-12-15"
@@ -313,11 +313,11 @@
         "source": "住建委月统计（实时抓取）"
       },
       "2026-11": {
-        "total": 16725,
+        "total": 16634,
         "residential": 14945,
-        "ratio": 0.8936,
-        "exact": false,
-        "source": "按当月住宅占网签总量比例推算"
+        "ratio": 0.8985,
+        "exact": true,
+        "source": "住建委月统计（实时抓取）"
       },
       "2026-12": {
         "total": 7669,
@@ -334,7 +334,7 @@
       "archivedDays": 401,
       "first": "2025-11-10",
       "last": "2026-12-15",
-      "updatedAt": "2026-12-16T14:52:09.184Z",
+      "updatedAt": "2026-12-16T22:00:05.095Z",
       "carriedThisRun": 156
     },
     "lastStockDate": "2026-12-15",
@@ -3101,7 +3101,7 @@
         "official-table"
       ],
       "officialTable": true,
-      "total": 626,
+      "total": 610,
       "totalQuality": "derived"
     },
     "2026-11-03": {
@@ -3114,7 +3114,7 @@
         "official-table"
       ],
       "officialTable": true,
-      "total": 600,
+      "total": 585,
       "totalQuality": "derived"
     },
     "2026-11-04": {
@@ -3127,7 +3127,7 @@
         "official-table"
       ],
       "officialTable": true,
-      "total": 754,
+      "total": 735,
       "totalQuality": "derived"
     },
     "2026-11-05": {
@@ -3140,7 +3140,7 @@
         "official-table"
       ],
       "officialTable": true,
-      "total": 719,
+      "total": 701,
       "totalQuality": "derived"
     },
     "2026-11-06": {
@@ -3153,7 +3153,7 @@
         "official-table"
       ],
       "officialTable": true,
-      "total": 703,
+      "total": 683,
       "totalQuality": "derived"
     },
     "2026-11-09": {
@@ -3831,7 +3831,7 @@
     "2026-11-08": {
       "date": "2026-11-08",
       "residential": 116,
-      "total": 130,
+      "total": 129,
       "residentialArea": 10842.14,
       "totalArea": 10985.4,
       "quality": "official",
@@ -5044,7 +5044,7 @@
         "history-archive"
       ],
       "officialTable": true,
-      "total": 83,
+      "total": 82,
       "totalQuality": "derived",
       "archived": true
     },
@@ -5058,7 +5058,7 @@
         "history-archive"
       ],
       "officialTable": true,
-      "total": 206,
+      "total": 205,
       "totalQuality": "derived",
       "archived": true
     },
@@ -5766,9 +5766,9 @@
       "month": "2026-11",
       "year": 2026,
       "monthNum": 11,
-      "total": 16725,
-      "totalExact": false,
-      "totalRatio": 0.8936,
+      "total": 16634,
+      "totalExact": true,
+      "totalRatio": 0.8985,
       "residential": 14945,
       "official": true,
       "source": "fangshi-monthly"

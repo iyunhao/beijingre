@@ -1,4 +1,4 @@
-/* ============ 设计变量 ============ */
+/* ============ è®¾è®¡å˜é‡ ============ */
 :root {
   --brand: #1b5cff;
   --brand-2: #3a72ff;
@@ -62,7 +62,7 @@
   }
 }
 
-/* ============ 基础 ============ */
+/* ============ åŸºç¡€ ============ */
 * { box-sizing: border-box; }
 
 html { -webkit-text-size-adjust: 100%; }
@@ -93,7 +93,7 @@ a { color: inherit; text-decoration: none; }
 
 .num { font-variant-numeric: tabular-nums; font-feature-settings: 'tnum'; }
 
-/* ============ 顶栏 ============ */
+/* ============ é¡¶æ  ============ */
 .topbar {
   position: sticky;
   top: 0;
@@ -158,7 +158,7 @@ a { color: inherit; text-decoration: none; }
 }
 .icon-btn:hover { background: rgba(255, 255, 255, 0.26); }
 
-/* ============ 主区 ============ */
+/* ============ ä¸»åŒº ============ */
 .main { padding: 22px 24px 40px; }
 
 /* KPI */
@@ -194,7 +194,7 @@ a { color: inherit; text-decoration: none; }
 
 .kpi-s { font-size: 11px; color: var(--faint); margin-top: 1px; }
 
-/* 栅格 */
+/* æ …æ ¼ */
 .grid {
   display: grid;
   grid-template-columns: minmax(0, 1.06fr) minmax(0, 1fr);
@@ -225,7 +225,7 @@ a { color: inherit; text-decoration: none; }
 
 .head-hint { font-size: 11px; color: var(--faint); }
 
-/* 月份切换 */
+/* æœˆä»½åˆ‡æ¢ */
 .month-nav { display: flex; align-items: center; gap: 4px; }
 
 .month-nav h2 {
@@ -251,7 +251,7 @@ a { color: inherit; text-decoration: none; }
 .nav-btn:hover:not(:disabled) { background: var(--brand-soft); color: var(--brand); }
 .nav-btn:disabled { opacity: 0.3; cursor: default; }
 
-/* ============ 日历 ============ */
+/* ============ æ—¥åŽ† ============ */
 .cal-head {
   display: grid;
   grid-template-columns: repeat(7, minmax(0, 1fr));
@@ -312,7 +312,7 @@ a { color: inherit; text-decoration: none; }
 
 .cell .v.muted { color: var(--faint); opacity: 0.55; font-weight: 400; font-size: 14px; }
 
-/* 周末推算值：虚线底 + 轻微降透明度，与实值区分 */
+/* å‘¨æœ«æŽ¨ç®—å€¼ï¼šè™šçº¿åº• + è½»å¾®é™é€æ˜Žåº¦ï¼Œä¸Žå®žå€¼åŒºåˆ† */
 .cell.est .v {
   opacity: 0.9;
   background-image: linear-gradient(to right, var(--faint) 40%, transparent 0);
@@ -355,7 +355,7 @@ a { color: inherit; text-decoration: none; }
   height: 8px;
 }
 
-/* ============ 数据质量 ============ */
+/* ============ æ•°æ®è´¨é‡ ============ */
 .quality-card { margin-top: 16px; }
 
 .q-empty { font-size: 12px; color: var(--faint); }
@@ -446,7 +446,7 @@ a { color: inherit; text-decoration: none; }
   font-variant-numeric: tabular-nums;
 }
 
-/* ============ 图表 ============ */
+/* ============ å›¾è¡¨ ============ */
 .tabs {
   display: inline-flex;
   background: var(--grid);
@@ -490,8 +490,11 @@ a { color: inherit; text-decoration: none; }
 .chart-wrap canvas { display: block; width: 100%; height: 238px; }
 .chart-wrap.small canvas { height: 160px; }
 .chart-wrap.tall canvas { height: 196px; }
+/* æœˆåº¦å¯¹æ¯”æ˜¾ç¤ºå…¨éƒ¨æœˆä»½ï¼šç”»å¸ƒæŒ‰æœˆä»½æ•°åŠ å®½ï¼Œå¤–å±‚æ¨ªå‘æ»‘åŠ¨æŸ¥çœ‹ */
+#monthWrap { overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; }
+#monthWrap canvas { width: auto; max-width: none; }
 
-/* 月度对比图例 */
+/* æœˆåº¦å¯¹æ¯”å›¾ä¾‹ */
 .month-legend {
   display: flex;
   align-items: center;
@@ -512,7 +515,7 @@ a { color: inherit; text-decoration: none; }
 .month-legend .lg-prev { background: var(--faint); opacity: 0.55; }
 .month-legend .lg-note { margin-left: auto; color: var(--faint); }
 
-/* 链家卡片 */
+/* é“¾å®¶å¡ç‰‡ */
 .lj-sum {
   display: flex;
   gap: 20px;
@@ -544,7 +547,7 @@ a { color: inherit; text-decoration: none; }
 }
 :root[data-theme='dark'] .tip { background: #e9edf5; color: #12141a; }
 
-/* ============ 说明 ============ */
+/* ============ è¯´æ˜Ž ============ */
 .notes {
   margin-top: 16px;
   background: var(--card);
@@ -583,7 +586,7 @@ a { color: inherit; text-decoration: none; }
   border-top: 1px solid var(--line);
 }
 
-/* ============ 页脚 ============ */
+/* ============ é¡µè„š ============ */
 .foot { padding: 0 0 28px; }
 .foot-in {
   display: flex;
@@ -594,7 +597,7 @@ a { color: inherit; text-decoration: none; }
   flex-wrap: wrap;
 }
 
-/* ============ 响应式 ============ */
+/* ============ å“åº”å¼ ============ */
 @media (max-width: 900px) {
   .grid { grid-template-columns: minmax(0, 1fr); }
   .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -650,7 +653,7 @@ a { color: inherit; text-decoration: none; }
   .kpi-v { font-size: 20px; }
 }
 
-/* ============ 口径切换（网上签约套数 / 住宅签约套数） ============ */
+/* ============ å£å¾„åˆ‡æ¢ï¼ˆç½‘ä¸Šç­¾çº¦å¥—æ•° / ä½å®…ç­¾çº¦å¥—æ•°ï¼‰ ============ */
 .metric-bar {
   display: flex;
   align-items: center;
@@ -694,7 +697,7 @@ a { color: inherit; text-decoration: none; }
   min-width: 0;
 }
 
-/* 缺口回补值（估算）：点线底 + 更低透明度，与「周末推算」再区分一档 */
+/* ç¼ºå£å›žè¡¥å€¼ï¼ˆä¼°ç®—ï¼‰ï¼šç‚¹çº¿åº• + æ›´ä½Žé€æ˜Žåº¦ï¼Œä¸Žã€Œå‘¨æœ«æŽ¨ç®—ã€å†åŒºåˆ†ä¸€æ¡£ */
 .cell.estg .v {
   opacity: 0.82;
   color: var(--muted);
@@ -732,10 +735,10 @@ a { color: inherit; text-decoration: none; }
   .metric-note { font-size: 11px; flex-basis: 100%; }
 }
 
-/* ============ 视图切换 / 周末合计 / 期房现房 ============ */
+/* ============ è§†å›¾åˆ‡æ¢ / å‘¨æœ«åˆè®¡ / æœŸæˆ¿çŽ°æˆ¿ ============ */
 [hidden] { display: none !important; }
 
-/* 历史周末：周六、周日两格合并为一格，只居中显示一行合计（实际值） */
+/* åŽ†å²å‘¨æœ«ï¼šå‘¨å…­ã€å‘¨æ—¥ä¸¤æ ¼åˆå¹¶ä¸ºä¸€æ ¼ï¼Œåªå±…ä¸­æ˜¾ç¤ºä¸€è¡Œåˆè®¡ï¼ˆå®žé™…å€¼ï¼‰ */
 .cell.weekend-group {
   background: var(--brand-soft);
   min-height: 76px;
@@ -754,10 +757,10 @@ a { color: inherit; text-decoration: none; }
 .cell.weekend-group.wk-est { border-style: dotted; border-color: var(--faint); }
 .cell.weekend-group.wk-est .d { color: var(--muted); }
 .cell.weekend-group.wk-est .v { color: var(--muted); }
-/* 跨月周末「日」落在次月：只显示当天自身值，弱化底色以区别于合计格 */
+/* è·¨æœˆå‘¨æœ«ã€Œæ—¥ã€è½åœ¨æ¬¡æœˆï¼šåªæ˜¾ç¤ºå½“å¤©è‡ªèº«å€¼ï¼Œå¼±åŒ–åº•è‰²ä»¥åŒºåˆ«äºŽåˆè®¡æ ¼ */
 .cell.weekend-group.xm-sun { background: transparent; border-style: dotted; border-color: var(--brand); }
 .cell.weekend-group.xm-sun .v { font-size: 16px; }
-/* 数据前沿的半对周末：周六已披露、周日未披露，合计不可得，只给占位不显示任何单日值 */
+/* æ•°æ®å‰æ²¿çš„åŠå¯¹å‘¨æœ«ï¼šå‘¨å…­å·²æŠ«éœ²ã€å‘¨æ—¥æœªæŠ«éœ²ï¼Œåˆè®¡ä¸å¯å¾—ï¼Œåªç»™å ä½ä¸æ˜¾ç¤ºä»»ä½•å•æ—¥å€¼ */
 .cell.weekend-group.wk-pending { background: transparent; border-style: dashed; border-color: var(--faint); }
 .cell.weekend-group.wk-pending .d { color: var(--muted); }
 .cell.weekend-group.wk-pending .v { color: var(--muted); font-size: 16px; }
@@ -766,18 +769,18 @@ a { color: inherit; text-decoration: none; }
 .dot.wk { background: var(--brand); border-radius: 2px; width: 8px; height: 8px; }
 .q-tag.q-weekend { background: var(--brand-soft); color: var(--brand); }
 .q-tag.q-weekend-est { background: var(--grid); color: var(--muted); }
-/* 未来周末：官方直采日 + 周合计精确反推日，单日值确知，各自单列 */
+/* æœªæ¥å‘¨æœ«ï¼šå®˜æ–¹ç›´é‡‡æ—¥ + å‘¨åˆè®¡ç²¾ç¡®åæŽ¨æ—¥ï¼Œå•æ—¥å€¼ç¡®çŸ¥ï¼Œå„è‡ªå•åˆ— */
 .q-tag.q-residual { background: var(--down-soft); color: var(--down); }
 .cell.wk-unknown { border: 1px dotted var(--faint); }
 .cell.wk-unknown .v { color: var(--faint); font-weight: 500; }
-/* 有确知单日值的周末：周六、周日各占一格，淡色底仅作身份提示，数字仍为该日实值 */
+/* æœ‰ç¡®çŸ¥å•æ—¥å€¼çš„å‘¨æœ«ï¼šå‘¨å…­ã€å‘¨æ—¥å„å ä¸€æ ¼ï¼Œæ·¡è‰²åº•ä»…ä½œèº«ä»½æç¤ºï¼Œæ•°å­—ä»ä¸ºè¯¥æ—¥å®žå€¼ */
 .cell.wk-single { background: var(--brand-soft); border-color: var(--brand); }
-/* 半对周末中尚未披露的一侧：只占位，不展示任何推算单日值 */
+/* åŠå¯¹å‘¨æœ«ä¸­å°šæœªæŠ«éœ²çš„ä¸€ä¾§ï¼šåªå ä½ï¼Œä¸å±•ç¤ºä»»ä½•æŽ¨ç®—å•æ—¥å€¼ */
 .cell.wk-pending { background: transparent; border-style: dashed; border-color: var(--faint); }
 .cell.wk-pending .v { color: var(--muted); }
 .cell.wk-pending .wk-sub { font-size: 9.5px; line-height: 12px; color: var(--muted); white-space: nowrap; }
 
-/* 期房 / 现房视图 */
+/* æœŸæˆ¿ / çŽ°æˆ¿è§†å›¾ */
 .month-legend .nh-qf { background: var(--brand); }
 .month-legend .nh-xf { background: #f08c2e; }
 .nh-wrap canvas { height: 244px; }
@@ -810,7 +813,7 @@ a { color: inherit; text-decoration: none; }
   .cell.weekend-group .v { font-size: 16px; }
 }
 
-/* ============ 期房 / 现房：三张日历 ============ */
+/* ============ æœŸæˆ¿ / çŽ°æˆ¿ï¼šä¸‰å¼ æ—¥åŽ† ============ */
 .nh-cal-section { margin-bottom: 16px; }
 
 .nh-cal-tools { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
@@ -933,7 +936,7 @@ a { color: inherit; text-decoration: none; }
   .nh-cal-foot { min-height: 0; }
 }
 
-/* ============ 独立数据校验报告（所有视图都可见） ============ */
+/* ============ ç‹¬ç«‹æ•°æ®æ ¡éªŒæŠ¥å‘Šï¼ˆæ‰€æœ‰è§†å›¾éƒ½å¯è§ï¼‰ ============ */
 .verify-card { margin-top: 16px; }
 
 .vf-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
@@ -990,7 +993,7 @@ a { color: inherit; text-decoration: none; }
   .vf-top .vf-meta { flex-basis: 100%; }
 }
 
-/* ---- 更长时间尺度 · 官方近五年年度数据 ---- */
+/* ---- æ›´é•¿æ—¶é—´å°ºåº¦ Â· å®˜æ–¹è¿‘äº”å¹´å¹´åº¦æ•°æ® ---- */
 .annual-card { margin-top: 16px; }
 .an-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 .an-col h3 { font-size: 12.5px; font-weight: 600; color: var(--text); margin-bottom: 10px; }
@@ -1005,14 +1008,14 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 760px) { .an-grid { grid-template-columns: minmax(0, 1fr); } }
 
 /* ============================================================
-   视觉升级 · v2
-   覆盖式追加：不修改上方任何原有规则，便于整体回滚。
-   只用 CSS 变量取色，明暗双主题自动一致；
-   刻意不对 .card 使用 transform（内部 canvas tooltip 依赖定位）。
+   è§†è§‰å‡çº§ Â· v2
+   è¦†ç›–å¼è¿½åŠ ï¼šä¸ä¿®æ”¹ä¸Šæ–¹ä»»ä½•åŽŸæœ‰è§„åˆ™ï¼Œä¾¿äºŽæ•´ä½“å›žæ»šã€‚
+   åªç”¨ CSS å˜é‡å–è‰²ï¼Œæ˜Žæš—åŒä¸»é¢˜è‡ªåŠ¨ä¸€è‡´ï¼›
+   åˆ»æ„ä¸å¯¹ .card ä½¿ç”¨ transformï¼ˆå†…éƒ¨ canvas tooltip ä¾èµ–å®šä½ï¼‰ã€‚
    ============================================================ */
 :root { --radius: 18px; }
 
-/* ---- 顶栏：三段柔光 + 玻璃质感 ---- */
+/* ---- é¡¶æ ï¼šä¸‰æ®µæŸ”å…‰ + çŽ»ç’ƒè´¨æ„Ÿ ---- */
 .topbar {
   background:
     radial-gradient(1000px 170px at 14% -70%, rgba(255, 255, 255, 0.22), transparent 72%),
@@ -1043,12 +1046,12 @@ a { color: inherit; text-decoration: none; }
 .icon-btn { transition: background 0.18s, transform 0.18s; }
 .icon-btn:hover { background: rgba(255, 255, 255, 0.26); transform: translateY(-1px); }
 
-/* ---- KPI：顶部彩色细条 + 极淡渐变 + hover 抬升 ---- */
+/* ---- KPIï¼šé¡¶éƒ¨å½©è‰²ç»†æ¡ + æžæ·¡æ¸å˜ + hover æŠ¬å‡ ---- */
 .kpis { gap: 14px; margin-bottom: 18px; }
-/* 主视图已下线「预估本月」，只改这一处为 3 列；
-   期房现房 / 库存两个视图仍是 4 张卡，不能全局改列数。 */
+/* ä¸»è§†å›¾å·²ä¸‹çº¿ã€Œé¢„ä¼°æœ¬æœˆã€ï¼Œåªæ”¹è¿™ä¸€å¤„ä¸º 3 åˆ—ï¼›
+   æœŸæˆ¿çŽ°æˆ¿ / åº“å­˜ä¸¤ä¸ªè§†å›¾ä»æ˜¯ 4 å¼ å¡ï¼Œä¸èƒ½å…¨å±€æ”¹åˆ—æ•°ã€‚ */
 .kpis-main { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-/* 「预估本月」下线后，让本月累计成为唯一的主视觉重点 */
+/* ã€Œé¢„ä¼°æœ¬æœˆã€ä¸‹çº¿åŽï¼Œè®©æœ¬æœˆç´¯è®¡æˆä¸ºå”¯ä¸€çš„ä¸»è§†è§‰é‡ç‚¹ */
 .kpis-main .kpi:first-child .kpi-v { color: var(--brand); }
 .kpi {
   position: relative;
@@ -1076,7 +1079,7 @@ a { color: inherit; text-decoration: none; }
 .kpi-v { letter-spacing: -0.8px; }
 .kpi-k { letter-spacing: 0.3px; }
 
-/* ---- 卡片：更清晰的边界与层次（不用 transform，避免影响图表 tooltip） ---- */
+/* ---- å¡ç‰‡ï¼šæ›´æ¸…æ™°çš„è¾¹ç•Œä¸Žå±‚æ¬¡ï¼ˆä¸ç”¨ transformï¼Œé¿å…å½±å“å›¾è¡¨ tooltipï¼‰ ---- */
 .card {
   border: 1px solid var(--line);
   transition: background 0.25s, border-color 0.22s, box-shadow 0.22s;
@@ -1101,7 +1104,7 @@ a { color: inherit; text-decoration: none; }
 }
 .head-hint { letter-spacing: 0.2px; }
 
-/* ---- 口径切换 / 图表区间切换 ---- */
+/* ---- å£å¾„åˆ‡æ¢ / å›¾è¡¨åŒºé—´åˆ‡æ¢ ---- */
 .metric-tabs {
   padding: 4px;
   border-radius: 12px;
@@ -1121,12 +1124,12 @@ a { color: inherit; text-decoration: none; }
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.10), inset 0 0 0 1px var(--line);
 }
 
-/* ---- 日历 ---- */
+/* ---- æ—¥åŽ† ---- */
 .cal-head { border-bottom-color: var(--line); }
 .cell.today { background: var(--brand-soft); }
 .cell.today::after { box-shadow: 0 0 0 3px rgba(27, 92, 255, 0.08); }
 
-/* ---- 月度对比图例：色块更有质感，说明做成胶囊 ---- */
+/* ---- æœˆåº¦å¯¹æ¯”å›¾ä¾‹ï¼šè‰²å—æ›´æœ‰è´¨æ„Ÿï¼Œè¯´æ˜Žåšæˆèƒ¶å›Š ---- */
 .month-legend { gap: 16px; }
 .month-legend .lg { width: 10px; height: 10px; border-radius: 3px; }
 .month-legend .lg-cur {
@@ -1147,9 +1150,9 @@ a { color: inherit; text-decoration: none; }
 ::selection { background: rgba(27, 92, 255, 0.18); }
 
 /* ============================================================
-   窄屏专项美化（覆盖上方响应式规则）
+   çª„å±ä¸“é¡¹ç¾ŽåŒ–ï¼ˆè¦†ç›–ä¸Šæ–¹å“åº”å¼è§„åˆ™ï¼‰
    ============================================================ */
-/* 760~900px 原本既不换行也不可滑，第 5 个 tab 会被裁掉，故横滑规则提前到 900px */
+/* 760~900px åŽŸæœ¬æ—¢ä¸æ¢è¡Œä¹Ÿä¸å¯æ»‘ï¼Œç¬¬ 5 ä¸ª tab ä¼šè¢«è£æŽ‰ï¼Œæ•…æ¨ªæ»‘è§„åˆ™æå‰åˆ° 900px */
 @media (max-width: 900px) {
   .metric-tabs {
     flex: 0 0 100%;
@@ -1172,7 +1175,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 @media (max-width: 760px) {
-  /* 口径切换由「换行占 3 行」改为单行横向滑动，右侧渐隐提示还能往右滑 */
+  /* å£å¾„åˆ‡æ¢ç”±ã€Œæ¢è¡Œå  3 è¡Œã€æ”¹ä¸ºå•è¡Œæ¨ªå‘æ»‘åŠ¨ï¼Œå³ä¾§æ¸éšæç¤ºè¿˜èƒ½å¾€å³æ»‘ */
   .metric-bar { gap: 10px; margin-bottom: 12px; }
   .metric-tabs {
     flex: 0 0 100%;
@@ -1200,7 +1203,7 @@ a { color: inherit; text-decoration: none; }
     border-left: 2px solid var(--brand-soft);
   }
 
-  /* 3 张 KPI 等宽等高：标签与副标题一律单行省略，避免卡片参差 */
+  /* 3 å¼  KPI ç­‰å®½ç­‰é«˜ï¼šæ ‡ç­¾ä¸Žå‰¯æ ‡é¢˜ä¸€å¾‹å•è¡Œçœç•¥ï¼Œé¿å…å¡ç‰‡å‚å·® */
   .kpis-main { gap: 8px; margin-bottom: 12px; }
   .kpis-main .kpi { padding: 11px 9px 10px; border-radius: 13px; }
   .kpis-main .kpi-k { font-size: 10px; letter-spacing: 0; white-space: nowrap; }
@@ -1213,7 +1216,7 @@ a { color: inherit; text-decoration: none; }
     max-width: 100%;
   }
 
-  /* 卡片与留白 */
+  /* å¡ç‰‡ä¸Žç•™ç™½ */
   .card { padding: 14px 12px 13px; border-radius: 15px; }
   .card-head { margin-bottom: 11px; }
   .card-head > h2 { gap: 7px; }
@@ -1222,7 +1225,7 @@ a { color: inherit; text-decoration: none; }
   .col-right { gap: 12px; }
   .month-nav h2 { font-size: 16px; }
 
-  /* 图例 / 说明在窄屏自然换行 */
+  /* å›¾ä¾‹ / è¯´æ˜Žåœ¨çª„å±è‡ªç„¶æ¢è¡Œ */
   .month-legend { flex-wrap: wrap; gap: 10px; row-gap: 6px; }
   .month-legend .lg-note { margin-left: 0; font-size: 10px; }
   .chart-foot { font-size: 10.5px; }
@@ -1231,18 +1234,18 @@ a { color: inherit; text-decoration: none; }
 }
 
 /* ============================================================
-   v3 · 库存页日历「数字叠起来」修复
-   根因：库存数字有 6 位（27,328 / 53,472），而 3 张日历并排时每格
-        净宽只有 ~45px，固定 15px 字号却需要 ~53px，数字横向溢出本格、
-        压到相邻格的数字上，看起来就是两组数字叠在一起。
-        （期房/现房 tab 数字位数少，所以没暴露这个问题。）
-   对策：① 库存日历改 2 列并排，第三张限宽居中 → 格宽翻倍，字号不用缩
-        ② 数字字号按每格实际可用宽度自动收缩（JS 统一整表字号，见 app.js）
-        ③ CSS 兜底：数字超宽即裁切加省略号，绝不再叠到邻格
+   v3 Â· åº“å­˜é¡µæ—¥åŽ†ã€Œæ•°å­—å èµ·æ¥ã€ä¿®å¤
+   æ ¹å› ï¼šåº“å­˜æ•°å­—æœ‰ 6 ä½ï¼ˆ27,328 / 53,472ï¼‰ï¼Œè€Œ 3 å¼ æ—¥åŽ†å¹¶æŽ’æ—¶æ¯æ ¼
+        å‡€å®½åªæœ‰ ~45pxï¼Œå›ºå®š 15px å­—å·å´éœ€è¦ ~53pxï¼Œæ•°å­—æ¨ªå‘æº¢å‡ºæœ¬æ ¼ã€
+        åŽ‹åˆ°ç›¸é‚»æ ¼çš„æ•°å­—ä¸Šï¼Œçœ‹èµ·æ¥å°±æ˜¯ä¸¤ç»„æ•°å­—å åœ¨ä¸€èµ·ã€‚
+        ï¼ˆæœŸæˆ¿/çŽ°æˆ¿ tab æ•°å­—ä½æ•°å°‘ï¼Œæ‰€ä»¥æ²¡æš´éœ²è¿™ä¸ªé—®é¢˜ã€‚ï¼‰
+   å¯¹ç­–ï¼šâ‘  åº“å­˜æ—¥åŽ†æ”¹ 2 åˆ—å¹¶æŽ’ï¼Œç¬¬ä¸‰å¼ é™å®½å±…ä¸­ â†’ æ ¼å®½ç¿»å€ï¼Œå­—å·ä¸ç”¨ç¼©
+        â‘¡ æ•°å­—å­—å·æŒ‰æ¯æ ¼å®žé™…å¯ç”¨å®½åº¦è‡ªåŠ¨æ”¶ç¼©ï¼ˆJS ç»Ÿä¸€æ•´è¡¨å­—å·ï¼Œè§ app.jsï¼‰
+        â‘¢ CSS å…œåº•ï¼šæ•°å­—è¶…å®½å³è£åˆ‡åŠ çœç•¥å·ï¼Œç»ä¸å†å åˆ°é‚»æ ¼
    ============================================================ */
 
-/* ① 库存日历：宽屏两张并排 + 第三张整行（限宽居中，保持格宽一致）；
-       ≤1000px 改为单列，让每格更宽，6 位数也能用 15px 字号完整显示 */
+/* â‘  åº“å­˜æ—¥åŽ†ï¼šå®½å±ä¸¤å¼ å¹¶æŽ’ + ç¬¬ä¸‰å¼ æ•´è¡Œï¼ˆé™å®½å±…ä¸­ï¼Œä¿æŒæ ¼å®½ä¸€è‡´ï¼‰ï¼›
+       â‰¤1000px æ”¹ä¸ºå•åˆ—ï¼Œè®©æ¯æ ¼æ›´å®½ï¼Œ6 ä½æ•°ä¹Ÿèƒ½ç”¨ 15px å­—å·å®Œæ•´æ˜¾ç¤º */
 #stockView .nh-cals { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 #stockView .nh-cals .nh-cal:last-child { grid-column: 1 / -1; }
 #stockView .nh-cals .nh-cal:last-child .cal-head,
@@ -1260,7 +1263,7 @@ a { color: inherit; text-decoration: none; }
   }
 }
 
-/* ③ 兜底：格内文字一律不得溢出本格（超出即裁切加省略号） */
+/* â‘¢ å…œåº•ï¼šæ ¼å†…æ–‡å­—ä¸€å¾‹ä¸å¾—æº¢å‡ºæœ¬æ ¼ï¼ˆè¶…å‡ºå³è£åˆ‡åŠ çœç•¥å·ï¼‰ */
 .cell .v,
 .cell .c {
   max-width: 100%;
@@ -1275,7 +1278,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 @media (max-width: 620px) {
-  /* 库存日历在手机上改为单列一行 */
+  /* åº“å­˜æ—¥åŽ†åœ¨æ‰‹æœºä¸Šæ”¹ä¸ºå•åˆ—ä¸€è¡Œ */
   #stockView .nh-cals { grid-template-columns: minmax(0, 1fr); }
   #stockView .nh-cals .nh-cal:last-child { grid-column: auto; }
   #stockView .nh-cals .nh-cal:last-child .cal-head,

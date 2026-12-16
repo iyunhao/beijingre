@@ -3072,7 +3072,7 @@
         "official-table"
       ],
       "officialTable": true,
-      "total": 626,
+      "total": 610,
       "totalQuality": "derived"
     },
     "2026-11-03": {
@@ -3085,7 +3085,7 @@
         "official-table"
       ],
       "officialTable": true,
-      "total": 600,
+      "total": 585,
       "totalQuality": "derived"
     },
     "2026-11-04": {
@@ -3098,7 +3098,7 @@
         "official-table"
       ],
       "officialTable": true,
-      "total": 754,
+      "total": 735,
       "totalQuality": "derived"
     },
     "2026-11-05": {
@@ -3111,7 +3111,7 @@
         "official-table"
       ],
       "officialTable": true,
-      "total": 719,
+      "total": 701,
       "totalQuality": "derived"
     },
     "2026-11-06": {
@@ -3124,13 +3124,13 @@
         "official-table"
       ],
       "officialTable": true,
-      "total": 703,
+      "total": 683,
       "totalQuality": "derived"
     },
     "2026-11-08": {
       "date": "2026-11-08",
       "residential": 116,
-      "total": 130,
+      "total": 129,
       "residentialArea": 10842.14,
       "totalArea": 10985.4,
       "quality": "official",
@@ -4359,7 +4359,7 @@
         "history-archive"
       ],
       "officialTable": true,
-      "total": 83,
+      "total": 82,
       "totalQuality": "derived",
       "archived": true
     },
@@ -4373,7 +4373,7 @@
         "history-archive"
       ],
       "officialTable": true,
-      "total": 206,
+      "total": 205,
       "totalQuality": "derived",
       "archived": true
     },
@@ -5286,5 +5286,5 @@
       "archived": true
     }
   },
-  "updatedAt": "2026-12-16T14:52:09.184Z"
+  "updatedAt": "2026-12-16T22:00:05.095Z"
 }
