@@ -323,7 +323,16 @@
       "totalArea": 57170.7,
       "source": "zjw",
       "capturedAt": "2026-12-15T02:46:30.868Z"
+    },
+    "2026-12-15": {
+      "date": "2026-12-15",
+      "residential": 555,
+      "total": 610,
+      "residentialArea": 50229.43,
+      "totalArea": 55829.09,
+      "source": "zjw",
+      "capturedAt": "2026-12-16T01:59:59.419Z"
     }
   },
-  "updatedAt": "2026-12-15T02:46:30.868Z"
+  "updatedAt": "2026-12-16T01:59:59.419Z"
 }

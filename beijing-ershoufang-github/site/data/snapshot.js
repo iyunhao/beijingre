@@ -3,7 +3,7 @@ window.__SNAPSHOT__ = {
   "city": "北京",
   "metric": "residential",
   "metricLabel": "住宅签约套数",
-  "updatedAt": "2026-12-15T15:41:34.058Z",
+  "updatedAt": "2026-12-16T02:00:05.287Z",
   "days": [
     {
       "date": "2025-11-10",
@@ -8735,6 +8735,25 @@ window.__SNAPSHOT__ = {
       "weekendSum": null,
       "holiday": null,
       "makeupWorkday": false
+    },
+    {
+      "date": "2026-12-15",
+      "value": 555,
+      "residential": 555,
+      "total": 610,
+      "quality": "official",
+      "totalQuality": "official",
+      "estimated": false,
+      "sources": [
+        "zjw-archive"
+      ],
+      "weekend": false,
+      "singleDayKnown": false,
+      "unknownSplit": false,
+      "exactResidual": false,
+      "weekendSum": null,
+      "holiday": null,
+      "makeupWorkday": false
     }
   ],
   "months": {
@@ -8887,7 +8906,7 @@ window.__SNAPSHOT__ = {
       "month": "2026-12",
       "year": 2026,
       "monthNum": 12,
-      "total": 7048,
+      "total": 7669,
       "totalExact": false,
       "totalRatio": 0.8936
     }
@@ -9477,6 +9496,19 @@ window.__SNAPSHOT__ = {
       "xfResidentialArea": 7195.24,
       "source": "住建委（实时抓取）",
       "capturedAt": "2026-12-15T02:46:31.394Z"
+    },
+    {
+      "date": "2026-12-15",
+      "qfTotal": 62,
+      "qfResidential": 38,
+      "qfTotalArea": 5270.23,
+      "qfResidentialArea": 4769.51,
+      "xfTotal": 371,
+      "xfResidential": 106,
+      "xfTotalArea": 19925.56,
+      "xfResidentialArea": 10701.99,
+      "source": "住建委（实时抓取）",
+      "capturedAt": "2026-12-16T02:00:00.572Z"
     }
   ],
   "stocks": [
@@ -10153,6 +10185,21 @@ window.__SNAPSHOT__ = {
       "source": "住建委（实时抓取）",
       "note": null,
       "capturedAt": "2026-12-15T02:46:31.466Z",
+      "live": true
+    },
+    {
+      "date": "2026-12-15",
+      "qfStockTotal": 59095,
+      "qfStockResidential": 26006,
+      "qfStockTotalArea": 5366862.68,
+      "qfStockResidentialArea": 3807261.52,
+      "xfStockTotal": 207002,
+      "xfStockResidential": 26020,
+      "xfStockTotalArea": 10856171.07,
+      "xfStockResidentialArea": 3194235.37,
+      "source": "住建委（实时抓取）",
+      "note": null,
+      "capturedAt": "2026-12-16T02:00:00.581Z",
       "live": true
     }
   ],
@@ -11043,12 +11090,12 @@ window.__SNAPSHOT__ = {
   "quality": {
     "range": {
       "from": "2025-11-10",
-      "to": "2026-12-14"
+      "to": "2026-12-15"
     },
-    "rebuiltAt": "2026-12-15T15:41:34.058Z",
+    "rebuiltAt": "2026-12-16T02:00:05.287Z",
     "counts": {
-      "total": 400,
-      "official": 348,
+      "total": 401,
+      "official": 349,
       "exact": 38,
       "derived": 14,
       "estimated": 0
@@ -11221,11 +11268,11 @@ window.__SNAPSHOT__ = {
       },
       {
         "month": "2026-12",
-        "days": 14,
-        "weekdays": 10,
+        "days": 15,
+        "weekdays": 11,
         "estimated": 0,
         "derived": 0,
-        "sum": 6298,
+        "sum": 6853,
         "official": null,
         "deviation": null,
         "missingWeekdays": 0,
@@ -11333,8 +11380,8 @@ window.__SNAPSHOT__ = {
         "source": "按当月住宅占网签总量比例推算"
       },
       "2026-12": {
-        "total": 7048,
-        "residential": 6298,
+        "total": 7669,
+        "residential": 6853,
         "ratio": 0.8936,
         "exact": false,
         "source": "按当月住宅占网签总量比例推算"
