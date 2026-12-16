@@ -29,7 +29,15 @@
  */
 const fs = require('fs');
 const path = require('path');
-const { SOURCES, fetchText, parseOfficial, parseNewHome, parseStockStats } = require('../src/parse');
+const {
+  SOURCES,
+  fetchText,
+  parseOfficial,
+  parseAgency,
+  parseNewHome,
+  parseStockStats,
+} = require('../src/parse');
+const external = require('../src/external');
 const captureArchive = require('../src/captureArchive');
 const newhomes = require('../src/newhomes');
 const stocks = require('../src/stocks');
@@ -80,6 +88,7 @@ function printGaps() {
   let direct = null;
   let stockDirect = null;
   let nhDirect = null;
+  let agencyDirect = null;
   const db = store.get();
   stocks.seedArchive(db); // 冷启动补齐库存网页存档锚点（幂等）
   newhomes.seedArchive(db); // 冷启动补齐期房/现房网页存档锚点（幂等）
@@ -122,6 +131,16 @@ function printGaps() {
         if (nh.date && (nh.qf || nh.xf)) {
           const changed = newhomes.mergeLive(db, nh);
           nhDirect = `${nh.date} 期房住宅 ${nh.qf?.residential ?? '—'} / 现房住宅 ${nh.xf?.residential ?? '—'}${changed ? '（新增）' : '（已存在）'}`;
+        }
+
+        // 经纪机构月统计（链家签约套数 + 全市当月总量/住宅量）：官方页只保留最新一个月，
+        // 每月新榜单公布后这里会幂等写入 external.json，供「链家签约与市占率」图自动更新。
+        const agency = parseAgency(html);
+        if (agency.lianjia && agency.month) {
+          const merged = external.mergeAgency(agency);
+          if (merged) {
+            agencyDirect = `${agency.month} 链家 ${agency.lianjia.count} 套 / 全市 ${agency.cityTotal ?? '—'} 套${merged.changed ? '（新增）' : '（已存在）'}`;
+          }
         }
       }
       const parsed = parseStockStats(html);
@@ -227,6 +246,7 @@ function printGaps() {
   const nhLatest = newhomes.list(db).slice(-1)[0]?.date || null;
   const nhMetaChanged = db.meta.lastNewHomeDate !== nhLatest;
   if (nhMetaChanged) db.meta.lastNewHomeDate = nhLatest;
+  console.log(`[capture] 经纪机构月统计: ${agencyDirect || '无'}`);
   console.log(`[capture] 期房/现房直采: ${nhDirect || '无'}`);
   console.log(`[capture] 期房/现房存档: ${nhBefore} → ${nhAfter} 天（从线上合并回 ${nhFromLive} 天，最新 ${nhLatest || '—'}）`);
 
