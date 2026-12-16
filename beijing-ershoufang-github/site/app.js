@@ -284,8 +284,10 @@
     const recorded = days.filter((d) => d.value != null);
     const isComplete = elapsed >= total;
     const officialMonth = officialMonthValue(monthKey);
-    // 有官方月报时以官方为准（权威口径），否则用已披露日加总
-    const monthTotal = officialMonth != null ? officialMonth : sum;
+    // 早期月份（本站日序列尚未覆盖整月）用 external.json 里逐条标注出处的住建委月报值，
+    // 避免「25/11 蓝柱只有 21 天加总 10,783，而 26/11 灰柱用整月 14,446」的口径打架。
+    const pv = state.external && state.external.prevYear && state.external.prevYear[monthKey];
+    const monthTotal = officialMonth != null ? officialMonth : pv && pv.residential != null ? pv.residential : sum;
 
     // 「预估本月」已按用户要求下线，不再做剩余工作日外推；
     // 服务端 stats.js 的 forecast 字段仍保留（数据层，不影响页面）。

@@ -5284,7 +5284,18 @@
       "officialCapture": true,
       "totalQuality": "official",
       "archived": true
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "residential": 602,
+      "total": 681,
+      "quality": "official",
+      "sources": [
+        "zjw-archive"
+      ],
+      "officialCapture": true,
+      "totalQuality": "official"
     }
   },
-  "updatedAt": "2026-12-16T22:00:05.095Z"
+  "updatedAt": "2026-12-16T22:24:04.391Z"
 }
