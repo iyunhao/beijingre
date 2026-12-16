@@ -208,11 +208,19 @@
    */
   function archivedMonthValue(monthKey) {
     const pv = state.external && state.external.prevYear && state.external.prevYear[monthKey];
-    if (!pv || pv.residential == null) return null;
-    if (state.metric !== 'total') return pv.residential;
+    // 本站自己入库的官方月报也算存档：年鉴式数据只增不删，2026 各月会成为 2027 的去年同期。
+    // 这样随着时间推移，灰柱逐年自动接上，不需要人工往 external.json 补 prevYear。
+    const m = state.months && state.months[monthKey];
+    const fromSite = m && m.official && m.residential != null ? m.residential : null;
+    const residential = pv && pv.residential != null ? pv.residential : fromSite;
+    if (residential == null) return null;
+    if (state.metric !== 'total') return residential;
     const mt = state.external.monthlyTotal && state.external.monthlyTotal[monthKey];
     if (mt && mt.total) return mt.total;
-    return Math.round(pv.residential / globalRatio());
+    // 只有官方月报的 total 才可信；早期月份的 months[].total 是部分逐日加总换算，
+    // 拿它当整月总量会得出 12,418 这种偏低的错值，必须改用权威住宅值按占比换算。
+    if (m && m.official && m.total) return m.total;
+    return Math.round(residential / globalRatio());
   }
 
   /** 去年同月（住宅口径为原值；总量口径按住宅占比换算） */
