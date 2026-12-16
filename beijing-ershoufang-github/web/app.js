@@ -648,12 +648,14 @@
   // ---------- 渲染：图表 ----------
   const chartState = { day: null, month: null };
 
-  function setupCanvas(canvas, cssH) {
+  function setupCanvas(canvas, cssH, cssWOverride) {
     const rect = canvas.parentElement.getBoundingClientRect();
-    const cssW = Math.max(200, rect.width);
+    const cssW = Math.max(200, cssWOverride || rect.width);
     const dpr = Math.min(window.devicePixelRatio || 1, 3);
     canvas.width = Math.round(cssW * dpr);
     canvas.height = Math.round(cssH * dpr);
+    // 显式写回 CSS 宽度：月度对比画布可能比容器宽，靠外层容器横向滑动查看
+    canvas.style.width = Math.round(cssW) + 'px';
     canvas.style.height = cssH + 'px';
     const ctx = canvas.getContext('2d');
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -778,14 +780,12 @@
     canvas._geom = { padL, padR, step, points: win.points };
   }
 
-  // 近 N 个月：本月 vs 去年同期。窄屏用 4 个月，让每组双柱 + 双数值不拥挤。
-  function monthCompare(count) {
+  // 全部有数据的月份：本月 vs 去年同期。画布按月份数加宽，外层横向滑动查看。
+  function monthCompare() {
     const keys = [...new Set(state.days.map((d) => d.date.slice(0, 7)))].sort();
     if (!keys.length) return [];
-    const end = keys[keys.length - 1];
     const list = [];
-    for (let i = count - 1; i >= 0; i--) {
-      const k = addMonth(end, -i);
+    for (const k of keys) {
       const ms = monthSummary(k);
       const prevKey = `${Number(k.slice(0, 4)) - 1}${k.slice(4)}`;
       const prev = prevYearValue(prevKey);
@@ -814,19 +814,22 @@
     const canvas = $('#monthChart');
     if (!canvas) return;
 
-    // 窄屏每组要容纳两根柱 + 两串数字，减少到 4 个月比强行缩字号更清晰。
     const narrow = canvas.parentElement.clientWidth < 480;
-    const items = monthCompare(narrow ? 4 : 6);
+    const items = monthCompare();
     chartState.month = items;
 
     const done = items.filter((i) => i.yoy != null).length;
     const withPrev = items.filter((i) => i.prev != null && i.complete).length;
     $('#monthHint').textContent = items.length
-      ? `近 ${items.length} 个月 · ${withPrev} 个月有去年同期 · 同比 ${done} 个月可比`
+      ? `共 ${items.length} 个月 · ${withPrev} 个月有去年同期 · 同比 ${done} 个月可比 · 左右滑动查看`
       : '暂无完整月份';
 
+    // 每组双柱 + 双数值需要足够宽度；画布比容器宽时由 #monthWrap 横向滑动。
+    const visibleW = canvas.parentElement.clientWidth;
+    const perMonth = narrow ? 74 : 86;
+    const cssW = Math.max(visibleW, 48 + 10 + items.length * perMonth);
     // 顶部要同时容纳「今年」与「去年同期」两串数字，画布比原来高一些
-    const { ctx, W, H } = setupCanvas(canvas, narrow ? 208 : 224);
+    const { ctx, W, H } = setupCanvas(canvas, narrow ? 208 : 224, cssW);
     if (!items.length) return;
 
     const padL = 48;
@@ -984,8 +987,7 @@
 
     const foot = $('#monthFoot');
     if (foot) {
-      // 窄屏为容纳双柱 + 双数值只画近 4 个月，如实说明，避免被误认为数据缺失
-      const narrowNote = narrow ? '窄屏为并排容纳两串数字，此处显示近 4 个月。' : '';
+      const narrowNote = items.length > 6 ? '全部月份已绘出，左右滑动画布可查看早期月份。' : '';
       if (state.metric === 'total') {
         const exact = items.filter((i) => i.totalExact).length;
         foot.textContent =
