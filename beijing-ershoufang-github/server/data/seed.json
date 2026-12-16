@@ -2,9 +2,9 @@
   "meta": {
     "city": "北京",
     "metric": "residential",
-    "updatedAt": "2026-12-16T22:43:41.461Z",
+    "updatedAt": "2026-12-16T22:45:16.810Z",
     "lastError": null,
-    "rebuiltAt": "2026-12-16T22:43:41.461Z",
+    "rebuiltAt": "2026-12-16T22:45:16.810Z",
     "range": {
       "from": "2025-11-10",
       "to": "2026-12-16"
