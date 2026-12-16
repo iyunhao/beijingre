@@ -1,8 +1,14 @@
 name: 每日更新北京网签看板
 
+# 官方页通常在北京时间 09:00~10:30 发布前一日数据；GitHub Actions 的 cron
+# 在高峰时段可能延迟 50~70 分钟。因此在发布窗口内每 20 分钟跑一次（UTC 00:00~05:00
+# = 北京 08:00~13:00），再加一次晚间补漏（UTC 14:05 = 北京 22:05）。
+# 没有新数据时提交步骤会跳过，不会刷屏；公开仓库的 Actions 分钟数免费。
 on:
   schedule:
-    - cron: '5 1,14 * * *'
+    - cron: '*/20 0-5 * * *'
+    - cron: '5 14 * * *'
+  # 允许在 Actions 页面手动点「Run workflow」立刻更新一次
   workflow_dispatch:
 
 permissions:
@@ -15,9 +21,6 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: beijing-ershoufang-github
     steps:
       - name: 拉取仓库
         uses: actions/checkout@v4
@@ -27,11 +30,15 @@ jobs:
         with:
           node-version: '20'
 
+      # 关键点：store.json 不入库，新的一次运行必须从 seed.json 冷启动，
+      # 否则 rebuild 只会看到最近一年的滚动源，历史会被当成「新数据」而丢失。
       - name: 从种子恢复数据库
         run: cp -f server/data/seed.json server/data/store.json
 
       - name: 抓取官方最新数据并重建
         env:
+          # 静态站点没有 /api/capture 接口，置空可跳过「线上合并」这一步，
+          # 避免每次都去请求已下线的工作室沙箱地址。
           LIVE_URL: ''
         run: npm run capture
 
@@ -42,15 +49,13 @@ jobs:
         run: npm run static:build
 
       - name: 提交数据变更
-        working-directory: ${{ github.workspace }}
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          P=beijing-ershoufang-github
-          git add "$P/server/data/seed.json" "$P/server/data/capture-archive.json" \
-                  "$P/server/data/newhomes-archive.json" "$P/server/data/stocks-archive.json" \
-                  "$P/server/data/history-archive.json" "$P/server/data/verification.json" \
-                  "$P/web/data/snapshot.js" "$P/site/"
+          git add server/data/seed.json server/data/capture-archive.json \
+                  server/data/newhomes-archive.json server/data/stocks-archive.json \
+                  server/data/history-archive.json server/data/external.json \
+                  server/data/verification.json web/data/snapshot.js site/
           if git diff --cached --quiet; then
             echo "本轮数据无变化，跳过提交。"
           else
