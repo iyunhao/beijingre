@@ -3,7 +3,7 @@ window.__SNAPSHOT__ = {
   "city": "北京",
   "metric": "residential",
   "metricLabel": "住宅签约套数",
-  "updatedAt": "2026-12-18T14:39:34.549Z",
+  "updatedAt": "2026-12-19T00:50:14.179Z",
   "days": [
     {
       "date": "2025-11-10",
@@ -769,7 +769,8 @@ window.__SNAPSHOT__ = {
       "totalQuality": "derived",
       "estimated": false,
       "sources": [
-        "fangshi-daily"
+        "fangshi-daily",
+        "history-archive"
       ],
       "weekend": false,
       "singleDayKnown": false,
@@ -788,7 +789,8 @@ window.__SNAPSHOT__ = {
       "totalQuality": "derived",
       "estimated": false,
       "sources": [
-        "fangshi-daily"
+        "fangshi-daily",
+        "history-archive"
       ],
       "weekend": false,
       "singleDayKnown": false,
@@ -807,7 +809,8 @@ window.__SNAPSHOT__ = {
       "totalQuality": "derived",
       "estimated": false,
       "sources": [
-        "fangshi-daily"
+        "fangshi-daily",
+        "history-archive"
       ],
       "weekend": false,
       "singleDayKnown": false,
@@ -826,7 +829,8 @@ window.__SNAPSHOT__ = {
       "totalQuality": "derived",
       "estimated": false,
       "sources": [
-        "fangshi-daily"
+        "fangshi-daily",
+        "history-archive"
       ],
       "weekend": false,
       "singleDayKnown": false,
@@ -8745,9 +8749,9 @@ window.__SNAPSHOT__ = {
       "totalQuality": "official",
       "estimated": false,
       "sources": [
-        "zjw-archive",
-        "history-archive",
-        "zjw"
+        "fangshi-daily",
+        "zjw",
+        "zjw-archive"
       ],
       "weekend": false,
       "singleDayKnown": false,
@@ -8766,9 +8770,9 @@ window.__SNAPSHOT__ = {
       "totalQuality": "official",
       "estimated": false,
       "sources": [
-        "zjw-archive",
-        "history-archive",
-        "zjw"
+        "fangshi-daily",
+        "zjw",
+        "zjw-archive"
       ],
       "weekend": false,
       "singleDayKnown": false,
@@ -8790,6 +8794,26 @@ window.__SNAPSHOT__ = {
         "zjw-archive",
         "history-archive",
         "zjw"
+      ],
+      "weekend": false,
+      "singleDayKnown": false,
+      "unknownSplit": false,
+      "exactResidual": false,
+      "weekendSum": null,
+      "holiday": null,
+      "makeupWorkday": false
+    },
+    {
+      "date": "2026-12-18",
+      "value": 661,
+      "residential": 661,
+      "total": 724,
+      "quality": "official",
+      "totalQuality": "official",
+      "estimated": false,
+      "sources": [
+        "fangshi-daily",
+        "zjw-archive"
       ],
       "weekend": false,
       "singleDayKnown": false,
@@ -8950,7 +8974,7 @@ window.__SNAPSHOT__ = {
       "month": "2026-12",
       "year": 2026,
       "monthNum": 12,
-      "total": 9068,
+      "total": 9808,
       "totalExact": false,
       "totalRatio": 0.8936
     }
@@ -9579,6 +9603,19 @@ window.__SNAPSHOT__ = {
       "xfResidentialArea": 5351.47,
       "source": "住建委（实时抓取）",
       "capturedAt": "2026-12-18T00:51:20.878Z"
+    },
+    {
+      "date": "2026-12-18",
+      "qfTotal": 119,
+      "qfResidential": 58,
+      "qfTotalArea": 10382.85,
+      "qfResidentialArea": 8005.66,
+      "xfTotal": 557,
+      "xfResidential": 74,
+      "xfTotalArea": 26284.05,
+      "xfResidentialArea": 8344.52,
+      "source": "住建委（实时抓取）",
+      "capturedAt": "2026-12-19T00:50:11.071Z"
     }
   ],
   "stocks": [
@@ -10300,6 +10337,21 @@ window.__SNAPSHOT__ = {
       "source": "住建委（实时抓取）",
       "note": null,
       "capturedAt": "2026-12-18T00:51:20.886Z",
+      "live": true
+    },
+    {
+      "date": "2026-12-18",
+      "qfStockTotal": 58359,
+      "qfStockResidential": 25796,
+      "qfStockTotalArea": 5316167.13,
+      "qfStockResidentialArea": 3775593.15,
+      "xfStockTotal": 204661,
+      "xfStockResidential": 26144,
+      "xfStockTotalArea": 10772230.03,
+      "xfStockResidentialArea": 3208809.48,
+      "source": "住建委（实时抓取）",
+      "note": null,
+      "capturedAt": "2026-12-19T00:50:11.077Z",
       "live": true
     }
   ],
@@ -11206,12 +11258,12 @@ window.__SNAPSHOT__ = {
   "quality": {
     "range": {
       "from": "2025-11-10",
-      "to": "2026-12-17"
+      "to": "2026-12-18"
     },
-    "rebuiltAt": "2026-12-18T14:39:34.549Z",
+    "rebuiltAt": "2026-12-19T00:50:14.179Z",
     "counts": {
-      "total": 403,
-      "official": 351,
+      "total": 404,
+      "official": 352,
       "exact": 38,
       "derived": 14,
       "estimated": 0
@@ -11223,7 +11275,7 @@ window.__SNAPSHOT__ = {
     "warnings": [
       "周总量冲突 2026-05-18：房市儿 8570 vs 凰家周刊 4126，采用凰家周刊",
       "周总量冲突 2026-05-25：房市儿 3739 vs 凰家周刊 4385，采用凰家周刊",
-      "周总量异常 2025-12-15：3109（fangshi-weekly），残差 -229 远超正常范围，已忽略"
+      "周总量异常 2025-12-15：403（fangshi-weekly），残差 -2935 远超正常范围，已忽略"
     ],
     "reconciliation": [
       {
@@ -11384,11 +11436,11 @@ window.__SNAPSHOT__ = {
       },
       {
         "month": "2026-12",
-        "days": 17,
-        "weekdays": 13,
+        "days": 18,
+        "weekdays": 14,
         "estimated": 0,
         "derived": 0,
-        "sum": 8103,
+        "sum": 8764,
         "official": null,
         "deviation": null,
         "missingWeekdays": 0,
@@ -11398,8 +11450,8 @@ window.__SNAPSHOT__ = {
     "suspiciousWeeks": [
       {
         "week": "2025-12-15",
-        "residual": -229,
-        "anchor": 3109,
+        "residual": -2935,
+        "anchor": 403,
         "source": "fangshi-weekly"
       }
     ],
@@ -11496,8 +11548,8 @@ window.__SNAPSHOT__ = {
         "source": "住建委月统计（实时抓取）"
       },
       "2026-12": {
-        "total": 9068,
-        "residential": 8103,
+        "total": 9808,
+        "residential": 8764,
         "ratio": 0.8936,
         "exact": false,
         "source": "按当月住宅占网签总量比例推算"
