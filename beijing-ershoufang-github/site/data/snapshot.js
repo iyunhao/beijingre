@@ -3,7 +3,7 @@ window.__SNAPSHOT__ = {
   "city": "北京",
   "metric": "residential",
   "metricLabel": "住宅签约套数",
-  "updatedAt": "2026-12-20T10:25:56.905Z",
+  "updatedAt": "2026-12-20T18:11:09.168Z",
   "days": [
     {
       "date": "2025-11-10",
@@ -11317,7 +11317,7 @@ window.__SNAPSHOT__ = {
       "from": "2025-11-10",
       "to": "2026-12-19"
     },
-    "rebuiltAt": "2026-12-20T10:25:56.905Z",
+    "rebuiltAt": "2026-12-20T18:11:09.168Z",
     "counts": {
       "total": 405,
       "official": 353,
