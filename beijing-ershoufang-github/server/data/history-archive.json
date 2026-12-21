@@ -5354,11 +5354,14 @@
       "total": 164,
       "quality": "official",
       "sources": [
-        "zjw-archive"
+        "zjw-archive",
+        "history-archive",
+        "zjw"
       ],
       "officialCapture": true,
-      "totalQuality": "official"
+      "totalQuality": "official",
+      "archived": true
     }
   },
-  "updatedAt": "2026-12-21T05:01:21.299Z"
+  "updatedAt": "2026-12-21T13:16:17.101Z"
 }

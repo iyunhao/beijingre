@@ -3,7 +3,7 @@ window.__SNAPSHOT__ = {
   "city": "北京",
   "metric": "residential",
   "metricLabel": "住宅签约套数",
-  "updatedAt": "2026-12-21T05:01:20.177Z",
+  "updatedAt": "2026-12-21T13:16:17.123Z",
   "days": [
     {
       "date": "2025-11-10",
@@ -8861,7 +8861,9 @@ window.__SNAPSHOT__ = {
       "totalQuality": "official",
       "estimated": false,
       "sources": [
-        "zjw-archive"
+        "zjw-archive",
+        "history-archive",
+        "zjw"
       ],
       "weekend": true,
       "singleDayKnown": true,
@@ -11364,7 +11366,7 @@ window.__SNAPSHOT__ = {
       "from": "2025-11-10",
       "to": "2026-12-20"
     },
-    "rebuiltAt": "2026-12-21T05:01:20.177Z",
+    "rebuiltAt": "2026-12-21T13:16:17.123Z",
     "counts": {
       "total": 406,
       "official": 354,
